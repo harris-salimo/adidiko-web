@@ -8,32 +8,32 @@ import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
-import { AuthInterceptor } from './interceptors/auth.interceptor';
-import { AuthService } from './pages/auth/services';
-import { AuthGuard } from './pages/auth/guards/auth.guard';
-import { NavbarComponent } from './components/navbar/navbar.component';
-import { SidebarComponent } from './components/sidebar/sidebar.component';
-import { MycurrencyPipe } from './pipes/mycurrency.pipe';
-import { MydatePipe } from './pipes/mydate.pipe';
-import { Mydate2Pipe } from './pipes/mydate2.pipe';
+import { AuthInterceptor } from '../interceptors/auth.interceptor';
+import { AuthService } from '../services';
+import { AuthGuard } from '../guards/auth.guard';
+import { NavbarComponent } from '../components/navbar/navbar.component';
+import { SidebarComponent } from '../components/sidebar/sidebar.component';
+import { MycurrencyPipe } from '../pipes/mycurrency.pipe';
+import { MydatePipe } from '../pipes/mydate.pipe';
+import { Mydate2Pipe } from '../pipes/mydate2.pipe';
 import { routes } from './app.routes';
 
 @NgModule({
-  declarations: [
-    AppComponent,
-    NavbarComponent,
-    SidebarComponent,
-    MycurrencyPipe,
-    MydatePipe,
-    Mydate2Pipe,
-  ],
+  // declarations: [
+  //   AppComponent,
+  //   NavbarComponent,
+  //   SidebarComponent,
+  //   MycurrencyPipe,
+  //   MydatePipe,
+  //   Mydate2Pipe,
+  // ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     RouterModule.forRoot(routes, { useHash: true }),
     HttpClientModule,
     FormsModule,
-    ChartsModule,
+    // ChartsModule,
     FontAwesomeModule,
   ],
   providers: [
@@ -45,6 +45,6 @@ import { routes } from './app.routes';
     },
     AuthGuard,
   ],
-  bootstrap: [AppComponent],
+  // bootstrap: [AppComponent],
 })
 export class AppModule {}
